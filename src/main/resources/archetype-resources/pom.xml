@@ -39,4 +39,16 @@
       <url>https://maven.pkg.github.com/sdempsay/maven-repository</url>
     </repository>
   </distributionManagement>
+
+  <properties>
+    <exceptional-java.version>1.0.2</exceptional-java.version>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.dempsay.utils</groupId>
+      <artifactId>exceptional</artifactId>
+      <version>${exceptional-java.version}</version>
+    </dependency>
+  </dependencies>
 </project>
