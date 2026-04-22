@@ -1,4 +1,4 @@
-# ${groupId}.${artifactId} Instrcuations
+# ${groupId}.${artifactId} Instructions
 This is a single module Java project built with maven
 
 ## Rules
