@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.dempsay.maven</groupId>
+    <artifactId>dempsay-parent</artifactId>
+    <version>${archetype_parent_version}</version>
+  </parent>
+
+  <groupId>${groupId}</groupId>
+  <artifactId>${artifactId}</artifactId>
+  <version>1.1.0-SNAPSHOT</version>
+  <packaging>jar</packaging>
+
+  <name>Name of the projectk</name>
+  <description>Definition of the project</description>
+  <url>https://github.com/sdempsay/real-project</url>
+  <organization>
+    <name>Dempsay.org</name>
+    <url>http://www.dempsay.org</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+
+  <distributionManagement>
+    <site>
+      <id>maven-parent-site</id>
+      <url>${project.baseUri}</url>
+    </site>
+    <repository>
+      <id>github</id>
+      <name>GitHub Packages</name>
+      <url>https://maven.pkg.github.com/sdempsay/maven-repository</url>
+    </repository>
+  </distributionManagement>
+</project>

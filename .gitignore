@@ -1,0 +1,13 @@
+.checkstyle
+.classpath
+.DS_Store
+.project
+.factorypath
+.settings/
+.vscode/
+*target/
+*~
+.idea/
+*.iml
+*.log
+
